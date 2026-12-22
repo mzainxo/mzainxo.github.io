@@ -44,7 +44,7 @@ nav.scrolled{box-shadow:0 10px 40px rgba(0,0,0,.25)}
 .hero{position:relative;z-index:1}
 .status{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.88rem;color:var(--muted)}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(var(--accent-rgb),.6);animation:ping 2.4s infinite}
-#dynamic-header{margin:2.2rem 0 .4rem;min-height:2.2rem;font-size:clamp(3.5rem,10vw,6rem);font-weight:100;color:var(--accent)}
+#dynamic-header{text-align:left;margin:2.2rem 0 .4rem;min-height:2.2rem;font-size:clamp(3.5rem,10vw,6rem);font-weight:100;color:var(--accent)}
 #dynamic-header::after{content:"";display:inline-block;width:2px;height:1.1em;margin-left:4px;vertical-align:-.15em;background:var(--accent);animation:blink 1s steps(1) infinite}
 .header-name{font-stretch:100%;font-weight:800;font-size:clamp(2rem,5vw,3rem);line-height:.98;letter-spacing:-.035em;}
 .header-name .ch{display:inline-block;white-space:pre}

@@ -41,7 +41,7 @@
           else if (t >= at) s.textContent = pool[(Math.random() * pool.length) | 0];
           else s.textContent = '\u00A0';
         });
-        finished === spans.length ? done() : requestAnimationFrame(frame);
+        finished === spans.length ? (el.textContent = text, done()) : requestAnimationFrame(frame);
       })(start);
     });
   }
