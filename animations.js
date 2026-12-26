@@ -88,6 +88,7 @@
     reveals();
     spotlight(document.getElementById('header'));
     if (document.fonts && document.fonts.ready) await Promise.race([document.fonts.ready, sleep(1200)]);
+    await (window.enterReady || 0);
     root.classList.add('go');
     greetings(document.getElementById('dynamic-header'));
     await scrambleName(document.querySelector('.header-name'));

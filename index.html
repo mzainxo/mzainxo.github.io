@@ -8,6 +8,7 @@
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="tech.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,6 +30,7 @@
     <link rel="manifest" href="images/site.webmanifest">
 
     <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme-preference')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));document.documentElement.setAttribute('data-language',localStorage.getItem('language-preference')||'en')}catch(e){document.documentElement.setAttribute('data-language','en')}</script>
+<script>window.enterReady=new Promise(function(r){window.__enter=r;setTimeout(r,8000)})</script>
 </head>
 <body> 
     <div id="progress"></div>
@@ -45,6 +47,7 @@
                     </svg>
                 </button>
                 <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language to German">DEU</button>
+                <button class="sound-btn" id="sound-toggle" type="button" aria-label="Turn on sound effects" aria-pressed="false"></button>
             </li>
             <li><a href="#header">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -299,29 +302,42 @@
                     </ul>
                 </div>
                 <div class="tab-contents" id="cert">
-                <div class="cardskill" style="margin-top: 1.5rem;">
-                    <h3 class="blog-title">TryHackMe - AI Security Learning Path</h3>
-                    <span class="blog-time" style="color:var(--text-color)">Issued July 2026</span>
-                    <div class="description">
-                        This learning path builds a practical foundation in AI security, covering how AI systems are built, where they break, and how to defend them. It includes AI threat modelling, prompt injection, jailbreaking, AI supply chain security, and data poisoning in RAG systems, reinforced through hands-on labs.
+
+                    <div class="cardskill" style="margin-top: 1.5rem;">
+                        <h3 class="blog-title">TryHackMe - AI Security Learning Path</h3>
+                        <span class="blog-time" style="color:var(--text-color)">Issued July 2026</span>
+                        <div class="description">
+                            This learning path builds a practical foundation in AI security, covering how AI systems are built, where they break, and how to defend them. It includes AI threat modelling, prompt injection, jailbreaking, AI supply chain security, and data poisoning in RAG systems, reinforced through hands-on labs.
+                        </div>
+                        <div class="options">
+                            <span class="tag-sk">AI Security</span>
+                            <span class="tag-sk">LLM Security</span>
+                            <span class="tag-sk">Prompt Injection</span>
+                            <span class="tag-sk">Jailbreaking</span>
+                            <span class="tag-sk">Prompt Defence</span>
+                            <span class="tag-sk">AI Threat Modelling</span>
+                            <span class="tag-sk">AI Supply Chain Security</span>
+                            <span class="tag-sk">Data Poisoning</span>
+                            <span class="tag-sk">RAG Security</span>
+                            <span class="tag-sk">AI Forensics</span>
+                            <span class="tag-sk">OWASP LLM Top 10</span>
+                            <span class="tag-sk">Cybersecurity</span>
+                            <span class="tag-sk">Docker</span>
+                            <span class="tag-sk">Kubernetes</span>
+                            <span class="tag-sk">Jenkins</span>
+                            <span class="tag-sk">GitHub</span>
+                            <span class="tag-sk">SonarQube</span>
+                            <span class="tag-sk">Burp Suite</span>
+                            <span class="tag-sk">Nmap</span>
+                            <span class="tag-sk">Wireshark</span>
+                            <span class="tag-sk">Linux</span>
+                            <span class="tag-sk">Python</span>
+                            <span class="tag-sk">Java</span>
+                        </div>
+                        <div class="cardbtn">
+                            <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-82J6H3ET77.pdf" target="_blank" rel="noopener"><button class="btn6"><span class="button_top"><i class="fa-solid fa-square-arrow-up-right"></i></span></button></a>
+                        </div>
                     </div>
-                    <div class="options">
-                        <span class="tag-sk">AI Security</span>
-                        <span class="tag-sk">LLM Security</span>
-                        <span class="tag-sk">Prompt Injection</span>
-                        <span class="tag-sk">Jailbreaking</span>
-                        <span class="tag-sk">Prompt Defence</span>
-                        <span class="tag-sk">AI Threat Modelling</span>
-                        <span class="tag-sk">AI Supply Chain Security</span>
-                        <span class="tag-sk">Data Poisoning</span>
-                        <span class="tag-sk">RAG Security</span>
-                        <span class="tag-sk">AI Forensics</span>
-                        <span class="tag-sk">OWASP LLM Top 10</span>
-                    </div>
-                    <div class="cardbtn">
-                        <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-82J6H3ET77.pdf" target="_blank" rel="noopener"><button class="btn6"><span class="button_top"><i class="fa-solid fa-square-arrow-up-right"></i></span></button></a>
-                    </div>
-                </div>
                     <div class="cardskill" style="margin-top: 1.5rem;">
                         <h3 class="blog-title">IBM - Application Security for Developers and DevOps Professionals</h3>
                         <span class="blog-time" style="color:var(--text-color)">Issued March 2025</span>
@@ -778,6 +794,7 @@
     <script src="bot3d.js"></script>
     <script src="animations.js"></script>
     <script src="script.js"></script>
+    <script src="fx.js"></script>
 
 </body>
 </html>

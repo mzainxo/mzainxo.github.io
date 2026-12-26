@@ -1,0 +1,33 @@
+/* Tech theme layer: loads after style.css. Colors come from the existing theme variables. */
+[data-theme=dark]{--bg:#050a1c;--surface:#0a1228;--surface2:#101a36;--line:rgba(120,165,255,.16)}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#header,#about,#portfolio,#contact{position:relative;z-index:1;background:transparent}
+[data-theme=dark] body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:3;background:repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px)}
+.sub-title::before{content:"> ";font-family:'JetBrains Mono',monospace;color:var(--accent);font-weight:500}
+.header-name,.sub-title{text-shadow:0 0 28px rgba(var(--accent-rgb),.25)}
+.card,.cardskill{position:relative}
+[data-theme=dark] .card,[data-theme=dark] .cardskill,[data-theme=dark] .education-item{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01)),var(--surface);backdrop-filter:blur(6px)}
+.card::before,.cardskill::before{content:"";position:absolute;inset:6px;z-index:2;pointer-events:none;opacity:.5;transition:opacity .3s,inset .3s var(--ease);background:linear-gradient(var(--accent),var(--accent)) 0 0/14px 1px,linear-gradient(var(--accent),var(--accent)) 0 0/1px 14px,linear-gradient(var(--accent),var(--accent)) 100% 0/14px 1px,linear-gradient(var(--accent),var(--accent)) 100% 0/1px 14px,linear-gradient(var(--accent),var(--accent)) 0 100%/14px 1px,linear-gradient(var(--accent),var(--accent)) 0 100%/1px 14px,linear-gradient(var(--accent),var(--accent)) 100% 100%/14px 1px,linear-gradient(var(--accent),var(--accent)) 100% 100%/1px 14px;background-repeat:no-repeat}
+.card:hover::before,.cardskill:hover::before{opacity:1;inset:3px}
+.card:hover,.cardskill:hover{box-shadow:0 0 0 1px rgba(var(--accent-rgb),.35),0 14px 44px -14px rgba(var(--accent-rgb),.35)}
+.tag-sk,.tag{font-family:'JetBrains Mono',monospace;font-size:.74rem}
+input:focus,textarea:focus{box-shadow:0 0 0 1px var(--accent),0 0 22px -4px rgba(var(--accent-rgb),.5)}
+.sound-btn{width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:var(--text);cursor:pointer;font-size:.95rem;transition:background .25s,color .25s}
+.sound-btn:hover{background:var(--surface2)}
+.sound-btn[aria-pressed=true]{color:var(--accent)}
+#hud{position:fixed;left:16px;bottom:12px;z-index:4;font:500 .72rem 'JetBrains Mono',monospace;letter-spacing:.08em;color:var(--muted);pointer-events:none}
+#hud::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:var(--accent);animation:ping 2s infinite}
+#cur{position:fixed;left:0;top:0;width:32px;height:32px;border:1px solid var(--accent);border-radius:50%;pointer-events:none;z-index:999;opacity:0;transition:width .25s,height .25s,background .25s,opacity .3s}
+#cur.hov{width:54px;height:54px;background:rgba(var(--accent-rgb),.12)}
+#boot{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:1.5rem;background:#050a1c;color:#cfe3ff;transition:opacity .6s,visibility .6s}
+#boot.out{opacity:0;visibility:hidden}
+.boot-box{width:min(560px,100%)}
+#boot-log{min-height:9.5em;font:400 clamp(.78rem,2.6vw,.95rem)/1.7 'JetBrains Mono',monospace;color:#6fe86c;white-space:pre-wrap;word-break:break-word}
+.boot-bar{height:3px;margin:1rem 0 1.6rem;background:rgba(120,165,255,.16);overflow:hidden}
+.boot-bar i{display:block;height:100%;width:0;background:#33db30;box-shadow:0 0 12px #33db30;transition:width 1.7s linear}
+.boot-btns{display:flex;flex-wrap:wrap;gap:12px}
+.boot-btns[hidden]{display:none}
+.boot-btns .pill.ghost{color:#e9eef6;border-color:rgba(190,205,230,.3)}
+@media(max-width:640px){#hud,#cur{display:none}.card::before,.cardskill::before{inset:5px}}
+@media(pointer:coarse){#cur{display:none}}
+@media(prefers-reduced-motion:reduce){#hud::before{animation:none}.boot-bar i{transition:none}}
