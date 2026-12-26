@@ -10,7 +10,10 @@
   const css = document.createElement('style');
   css.textContent = `#bot3d{position:fixed;right:4vw;bottom:12vh;width:min(40vw,460px);height:min(40vw,460px);z-index:5;pointer-events:none;transition:all .8s cubic-bezier(.2,.8,.2,1)}
   #bot3d.mini{right:8px;bottom:8px;width:150px;height:150px}
-  #bot-chat-toggle{position:fixed;right:166px;bottom:38px;z-index:7;padding:9px 14px;border:1px solid var(--line,#334155);border-radius:999px;background:var(--surface,#121a27);color:var(--text,#e9eef6);font:600 .82rem 'Space Grotesk',system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.2);transition:transform .2s,border-color .2s}
+  #bot-chat-toggle{position:fixed;right:18px;bottom:174px;z-index:7;padding:9px 15px;border:1px solid var(--line,rgba(190,205,230,.15));border-radius:999px;background:var(--surface2,#182233);color:var(--text,#e9eef6);font:600 .82rem 'Space Grotesk',system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.24);transition:transform .2s,border-color .2s}
+  #bot-chat-toggle::before,#bot-chat-toggle::after{content:"";position:absolute;border:1px solid var(--line,rgba(190,205,230,.15));border-radius:50%;background:var(--surface2,#182233);pointer-events:none}
+  #bot-chat-toggle::before{right:5px;bottom:-7px;width:9px;height:9px}
+  #bot-chat-toggle::after{right:-5px;bottom:-15px;width:5px;height:5px}
   #bot-chat-toggle:hover{transform:translateY(-2px);border-color:var(--accent,#33db30)}
   #bot-chat-toggle[hidden],#bot-chat[hidden]{display:none}
   #bot-chat{position:fixed;right:18px;bottom:174px;z-index:7;display:flex;flex-direction:column;width:min(320px,calc(100vw - 28px));max-height:min(280px,calc(100vh - 190px));overflow:hidden;padding:0;border:1px solid var(--line,rgba(190,205,230,.15));border-radius:18px;background:var(--surface,#121a27);color:var(--text,#e9eef6);font:400 .86rem/1.45 'Space Grotesk',system-ui,sans-serif;box-shadow:0 18px 55px rgba(0,0,0,.35);animation:bot-chat-in .25s ease-out}
@@ -27,7 +30,7 @@
   .bot-chat-question-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;max-height:90px;overflow:auto}
   .bot-chat-question-list button{padding:6px 8px;border:1px solid var(--line,rgba(190,205,230,.15));border-radius:9px;background:transparent;color:var(--text,#e9eef6);font:500 .7rem/1.25 'Space Grotesk',system-ui,sans-serif;text-align:left;cursor:pointer}
   .bot-chat-question-list button:hover{border-color:var(--accent,#33db30);background:var(--surface2,#182233)}
-  @media(max-width:900px){#bot3d,#bot3d.mini{right:4px;bottom:4px;width:110px;height:110px}#bot-chat-toggle{right:120px;bottom:29px}#bot-chat{right:12px;bottom:130px;max-height:min(250px,calc(100vh - 145px))}}
+  @media(max-width:900px){#bot3d,#bot3d.mini{right:4px;bottom:4px;width:110px;height:110px}#bot-chat-toggle{right:12px;bottom:130px}#bot-chat{right:12px;bottom:130px;max-height:min(250px,calc(100vh - 145px))}}
   @media(prefers-reduced-motion:reduce){#bot3d,#bot-chat-toggle,#bot-chat{transition:none;animation:none}}`;
   document.head.appendChild(css);
 
