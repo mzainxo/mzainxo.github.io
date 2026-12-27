@@ -12,6 +12,7 @@ const germanText = {
   'About': 'Über mich',
   'Portfolio': 'Portfolio',
   'Contact': 'Kontakt',
+  'I usually reply within a day or two.': 'Ich antworte normalerweise innerhalb von ein bis zwei Tagen.',
   'MSc Computer Science @ TU Dresden': 'M.Sc. Informatik an der TU Dresden',
   "I'm Muhammad Zain": 'Ich bin Muhammad Zain',
   'Computer Science master’s student at TU Dresden with experience in cybersecurity. I focus on healthcare security and AI/LLM security.': 'Masterstudent der Informatik an der TU Dresden mit Erfahrung in Cybersicherheit. Mein Fokus liegt auf Sicherheit im Gesundheitswesen sowie auf KI- und LLM-Sicherheit.',
